@@ -2,6 +2,8 @@
 <h1 align="center">Clipbar</h1>
 <p align="center"><b>The last 50 things you copied. Nowhere but in memory.</b></p>
 
+<p align="center"><img src="docs/demo.gif" width="860" alt="Animation: a shortcut opens the list of copied texts, typing finds one, a click copies it"></p>
+
 Clipbar keeps the last 50 texts you copied. Open it, click one, and paste it as usual.
 
 Nothing is written to disk or sent anywhere. Quit Clipbar and the list is gone.
@@ -55,10 +57,11 @@ brew uninstall clipbar
 
 | File | What it does |
 |---|---|
-| `Sources/main.swift` | The list and the panel |
 | `Sources/HotKey.swift` | The system-wide shortcut |
 | `Sources/MenuApp.swift` | The menu bar icon, shared by this family |
+| `Sources/Panel.swift` | The list and the panel |
 | `build.sh` | Build and install |
+| `Tools/demo.sh` | Redraws the animation above, from the real panel and made-up data |
 
 ## More from this family
 

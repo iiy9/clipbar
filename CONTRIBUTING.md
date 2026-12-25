@@ -13,6 +13,8 @@ Open an [issue](https://github.com/iiy9/clipbar/issues/new/choose) and include y
 3. Try your change: copy a few texts, open the list with ⌃⌘V, search, and paste one back.
 4. Open a pull request that says what changed and how you tried it.
 
+If the panel looks different, run `./Tools/demo.sh` (needs ffmpeg) and commit the new animation.
+
 For a larger change, open an issue first so we can agree on the approach.
 
 `Sources/MenuApp.swift` is the same file in Portbar, Clipbar and Cambar. If you fix something there, say so in the pull request and it will be copied to the others.

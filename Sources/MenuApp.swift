@@ -57,7 +57,7 @@ final class MenuApp: NSObject, NSApplicationDelegate, NSPopoverDelegate {
     func popoverDidClose(_ notification: Notification) { onClose() }
 }
 
-let appName = Bundle.main.object(forInfoDictionaryKey: "CFBundleName") as? String ?? "App"
+let appName = Bundle.main.object(forInfoDictionaryKey: "CFBundleName") as? String ?? ProcessInfo.processInfo.processName
 
 struct PanelHeader<Trailing: View>: View {
     let subtitle: String
