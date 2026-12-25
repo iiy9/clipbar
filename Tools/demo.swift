@@ -18,6 +18,7 @@ struct Keys: View {
 }
 
 MainActor.assumeIsolated {
+    renderCard("Clipbar", "Find what you copied\nfive copies ago.")
     render(size: size, seconds: 9.5, still: 3, to: CommandLine.arguments[1]) { t in
         let open = ramp(t, 1.8, 0.25) * (1 - ramp(t, 6.7, 0.25))
         let query = "launch"

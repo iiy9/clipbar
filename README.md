@@ -65,11 +65,11 @@ brew uninstall clipbar
 
 ## More from this family
 
-| App | What it does |
-|---|---|
-| [Tuckbar](https://github.com/iiy9/tuckbar) | Hides and groups menu bar icons. No permissions. |
-| [Portbar](https://github.com/iiy9/portbar) | Shows which project is on which port, and stops it. |
-| [Cambar](https://github.com/iiy9/cambar) | A quick look at your camera before a call. |
+<p align="center">
+  <a href="https://github.com/iiy9/tuckbar"><img src="https://raw.githubusercontent.com/iiy9/tuckbar/main/docs/card.png" width="32%" alt="Tuckbar: hide menu bar icons, or group them behind one"></a>
+  <a href="https://github.com/iiy9/portbar"><img src="https://raw.githubusercontent.com/iiy9/portbar/main/docs/card.png" width="32%" alt="Portbar: see what runs on which port, and stop it"></a>
+  <a href="https://github.com/iiy9/cambar"><img src="https://raw.githubusercontent.com/iiy9/cambar/main/docs/card.png" width="32%" alt="Cambar: check yourself before the call"></a>
+</p>
 
 Too many icons now? Tuckbar puts them behind one.
 
