@@ -1,0 +1,25 @@
+#!/bin/zsh
+# Puts Clipbar.app in /Applications or removes it.
+set -e
+SOURCE=${CLIPBAR_APP:-@APP@}
+DEST=/Applications/Clipbar.app
+
+stop() {
+  pkill -x Clipbar || return 0
+  while pgrep -x Clipbar >/dev/null; do sleep 0.1; done
+}
+
+case "${1:-install}" in
+  install)
+    [[ -d "$SOURCE" ]] || { echo "Clipbar.app not found at $SOURCE" >&2; exit 1; }
+    stop
+    rm -rf $DEST
+    cp -R "$SOURCE" $DEST
+    open $DEST
+    echo "Clipbar is running. Look for its icon in the menu bar." ;;
+  uninstall)
+    stop
+    rm -rf $DEST
+    echo "Removed $DEST" ;;
+  *) echo "Usage: clipbar [install|uninstall]" >&2; exit 1 ;;
+esac
